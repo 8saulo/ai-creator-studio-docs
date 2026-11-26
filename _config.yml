@@ -1,0 +1,8 @@
+title: AI Creator Studio
+description: Documentação e tutoriais de integração (Windows)
+lang: pt-BR
+theme: jekyll-theme-cayman
+markdown: kramdown
+exclude:
+  - superpowers
+  - reference
